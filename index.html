@@ -29,6 +29,18 @@
 
   .btn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;background:linear-gradient(180deg,#2fd673,#13994a);color:#fff;text-decoration:none;font-weight:800;font-size:21px;padding:17px 20px;border-radius:16px;box-shadow:0 6px 0 #0b6b33,0 12px 26px rgba(0,0,0,.45);margin-top:24px}
   .btn:active{transform:translateY(3px);box-shadow:0 3px 0 #0b6b33}
+  .btn{position:relative;overflow:hidden;flex-direction:row;padding:15px 14px;gap:10px;animation:pulse 1.6s ease-in-out infinite}
+  .btn .lbl{display:flex;flex-direction:column;align-items:flex-start;line-height:1.2;text-align:left}
+  .btn .en{font-size:min(20px,5.1vw);font-weight:800;white-space:nowrap}
+  .btn .hi{font-size:min(15px,4.1vw);font-weight:600;opacity:.95;white-space:nowrap}
+  .btn::after{content:"";position:absolute;top:-20%;left:-40%;width:28%;height:140%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);transform:skewX(-20deg);animation:shine 2.4s ease-in-out infinite}
+  @keyframes pulse{0%,100%{transform:scale(1);box-shadow:0 6px 0 #0b6b33,0 12px 26px rgba(0,0,0,.45),0 0 0 0 rgba(47,214,115,.55)}50%{transform:scale(1.04);box-shadow:0 6px 0 #0b6b33,0 12px 26px rgba(0,0,0,.45),0 0 0 14px rgba(47,214,115,0)}}
+  @keyframes shine{0%{left:-40%}60%,100%{left:130%}}
+  .arrow{display:flex;justify-content:center;margin-top:20px;margin-bottom:-12px}
+  .arrow svg{width:44px;height:44px;animation:bounce 1s ease-in-out infinite}
+  @keyframes bounce{0%,100%{transform:translateY(0)}50%{transform:translateY(12px)}}
+  .sticky a{animation:pulse 1.6s ease-in-out infinite}
+  @media (prefers-reduced-motion:reduce){.btn,.btn::after,.arrow svg,.sticky a{animation:none}}
   .btn svg{width:26px;height:26px;flex:none}
   .note{font-size:13.5px;color:var(--muted);margin-top:12px}
 
@@ -88,11 +100,12 @@
     <p class="tag">अब आपकी माला… आपके फ़ोन में 🙏</p>
     <p class="tag2">राधा, कृष्ण, राम, शिव या अपना कोई भी नाम/मंत्र — रोज़ आसानी से जप करें।</p>
 
+    <div class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#f4c04e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v15M5 12l7 7 7-7"/></svg></div>
     <a class="btn" href="https://play.google.com/store/apps/details?id=com.asish.naamras" data-ev="hero">
       <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M4 2.8v18.4c0 .3.3.5.6.3l15.9-9.2c.3-.2.3-.6 0-.8L4.6 2.5c-.3-.2-.6 0-.6.3z"/></svg>
-      Google Play से Install करें
+      <span class="lbl"><span class="en">Install from Google Play</span><span class="hi">Google Play से Install करें</span></span>
     </a>
-    <p class="note">✓ मुफ़्त डाउनलोड &nbsp;•&nbsp; ✓ Android फ़ोन के लिए</p>
+    <p class="note" style="margin-top:14px">✓ मुफ़्त डाउनलोड &nbsp;•&nbsp; ✓ Android फ़ोन के लिए</p>
 
     <div class="chips">
       <span class="chip">बिना इंटरनेट</span>
@@ -171,7 +184,7 @@
     </ul>
     <a class="btn" href="https://play.google.com/store/apps/details?id=com.asish.naamras" data-ev="mid">
       <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M4 2.8v18.4c0 .3.3.5.6.3l15.9-9.2c.3-.2.3-.6 0-.8L4.6 2.5c-.3-.2-.6 0-.6.3z"/></svg>
-      अभी मुफ़्त Install करें
+      <span class="lbl"><span class="en">Install Now – Free</span><span class="hi">अभी मुफ़्त Install करें</span></span>
     </a>
   </section>
 
