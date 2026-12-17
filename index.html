@@ -10,7 +10,8 @@
 <meta property="og:description" content="अब आपकी माला, आपके फ़ोन में। Google Play से मुफ़्त डाउनलोड करें।">
 <meta property="og:image" content="https://skm7005119106-bot.github.io/naamras-logo.png">
 <meta property="og:type" content="website">
-<link rel="icon" href="naamras-logo.png">
+<link rel="icon" href="icon-192.png">
+<link rel="preload" as="image" href="img/logo-264.webp" type="image/webp" fetchpriority="high">
 <style>
   :root{--bg:#160c06;--card:#24140b;--gold:#f4c04e;--gold2:#ffdf8a;--text:#f7ead2;--muted:#cdb994;--green:#19b45a}
   *{box-sizing:border-box;margin:0;padding:0}
@@ -62,6 +63,8 @@
   .feat:nth-child(even) .shot{order:2}
   .shot{width:100%;border-radius:16px;display:block;box-shadow:0 10px 24px rgba(0,0,0,.5);border:3px solid #0d0703;background:#000;aspect-ratio:480/1039;object-fit:cover}
   .shot.cert{aspect-ratio:auto}
+  .feat picture{display:block;min-width:0}
+  .feat:nth-child(even) picture{order:2}
   .feat h3{font-size:19px;line-height:1.35;color:var(--gold2);margin-bottom:6px}
   .feat p{font-size:15px;color:var(--text);opacity:.9}
 
@@ -83,6 +86,7 @@
   /* sticky install bar */
   .sticky{position:fixed;left:0;right:0;bottom:0;background:rgba(22,12,6,.96);border-top:1px solid rgba(244,192,78,.25);padding:10px 16px calc(10px + env(safe-area-inset-bottom));backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);z-index:9}
   .sticky .in{max-width:480px;margin:0 auto;display:flex;align-items:center;gap:12px}
+  .sticky picture{flex:none;display:flex}
   .sticky img{width:46px;height:46px;border-radius:11px;flex:none}
   .sticky .t{flex:1;min-width:0}
   .sticky .t b{display:block;font-size:16px;color:var(--gold2)}
@@ -94,14 +98,14 @@
 
 <header class="hero">
   <div class="wrap">
-    <img class="logo" src="naamras-logo.png" alt="नामरस ऐप का लोगो" width="132" height="132">
+    <picture><source srcset="img/logo-264.webp" type="image/webp"><img class="logo" src="img/logo-264.jpg" alt="नामरस ऐप का लोगो" width="132" height="132" fetchpriority="high" decoding="async"></picture>
     <h1>नामरस</h1>
     <div class="sub">NAAMRAS • NAAM JAP COUNTER</div>
     <p class="tag">अब आपकी माला… आपके फ़ोन में 🙏</p>
     <p class="tag2">राधा, कृष्ण, राम, शिव या अपना कोई भी नाम/मंत्र — रोज़ आसानी से जप करें।</p>
 
     <div class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="#f4c04e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v15M5 12l7 7 7-7"/></svg></div>
-    <a class="btn" href="https://play.google.com/store/apps/details?id=com.asish.naamras" data-ev="hero">
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.asish.naamras&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding_page%26utm_campaign%3Dnaamras_site" data-ev="hero">
       <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M4 2.8v18.4c0 .3.3.5.6.3l15.9-9.2c.3-.2.3-.6 0-.8L4.6 2.5c-.3-.2-.6 0-.6.3z"/></svg>
       <span class="lbl"><span class="en">Install from Google Play</span><span class="hi">Google Play से Install करें</span></span>
     </a>
@@ -133,32 +137,32 @@
     <p class="lead">ऐप की असली स्क्रीन देखिए</p>
 
     <div class="feat">
-      <img class="shot" src="img/s-jap.jpg" alt="नाम जप काउंटर स्क्रीन" loading="lazy">
+      <picture><source srcset="img/s-jap.webp" type="image/webp"><img class="shot" src="img/s-jap.jpg" alt="नाम जप काउंटर स्क्रीन" loading="lazy" decoding="async"></picture>
       <div><h3>बस टैप करें, गिनती अपने आप</h3><p>स्क्रीन पर कहीं भी टैप करें। 108 जप पूरे होते ही एक माला पूरी — माला भी असली जैसी घूमती है।</p></div>
     </div>
 
     <div class="feat">
-      <img class="shot" src="img/s-auto.jpg" alt="ऑटो जप स्क्रीन" loading="lazy">
+      <picture><source srcset="img/s-auto.webp" type="image/webp"><img class="shot" src="img/s-auto.jpg" alt="ऑटो जप स्क्रीन" loading="lazy" decoding="async"></picture>
       <div><h3>समय कम है? ऑटो जप</h3><p>ऑटो जप चालू करें — जप अपने आप चलेगा, आपको बस सुनना है।</p></div>
     </div>
 
     <div class="feat">
-      <img class="shot cert" src="img/s-cert.jpg" alt="जप पूरा होने का सर्टिफिकेट" loading="lazy">
+      <picture><source srcset="img/s-cert.webp" type="image/webp"><img class="shot cert" src="img/s-cert.jpg" alt="जप पूरा होने का सर्टिफिकेट" loading="lazy" decoding="async"></picture>
       <div><h3>सुंदर सर्टिफिकेट</h3><p>जप पूरा होने पर आपके नाम का सुंदर प्रमाण पत्र — WhatsApp और सोशल मीडिया पर शेयर करें।</p></div>
     </div>
 
     <div class="feat">
-      <img class="shot" src="img/s-photo.jpg" alt="भगवान की फ़ोटो के साथ जप स्क्रीन" loading="lazy">
+      <picture><source srcset="img/s-photo.webp" type="image/webp"><img class="shot" src="img/s-photo.jpg" alt="भगवान की फ़ोटो के साथ जप स्क्रीन" loading="lazy" decoding="async"></picture>
       <div><h3>हर नाम के साथ भगवान की फ़ोटो</h3><p>राधा, कृष्ण, राम, शिव… हर नाम के साथ सुंदर फ़ोटो। चाहें तो अपनी गैलरी की फ़ोटो भी लगाएँ।</p></div>
     </div>
 
     <div class="feat">
-      <img class="shot" src="img/s-theme.jpg" alt="रंग-बिरंगी थीम" loading="lazy">
+      <picture><source srcset="img/s-theme.webp" type="image/webp"><img class="shot" src="img/s-theme.jpg" alt="रंग-बिरंगी थीम" loading="lazy" decoding="async"></picture>
       <div><h3>रंग-बिरंगी थीम्स</h3><p>जो रंग मन को भाए, वही लगाइए — काला-सोना, नीला, केसरिया, तुलसी और भी।</p></div>
     </div>
 
     <div class="feat">
-      <img class="shot" src="img/s-lang.jpg" alt="बांग्ला भाषा में ऐप" loading="lazy">
+      <picture><source srcset="img/s-lang.webp" type="image/webp"><img class="shot" src="img/s-lang.jpg" alt="बांग्ला भाषा में ऐप" loading="lazy" decoding="async"></picture>
       <div><h3>आपकी भाषा में</h3><p>हिंदी, English, বাংলা, ଓଡ଼ିଆ, मराठी, ગુજરાતી — जो भाषा आपकी, वही नामरस की।</p></div>
     </div>
   </section>
@@ -182,7 +186,7 @@
       <li><span class="num">2</span><div>Play Store में <b>Install</b> दबाएँ। (इसी पीले लोगो वाला ऐप ही असली नामरस है)</div></li>
       <li><span class="num">3</span><div>ऐप खोलें, अपना नाम लिखें और आज से ही जप शुरू करें। 🙏</div></li>
     </ul>
-    <a class="btn" href="https://play.google.com/store/apps/details?id=com.asish.naamras" data-ev="mid">
+    <a class="btn" href="https://play.google.com/store/apps/details?id=com.asish.naamras&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding_page%26utm_campaign%3Dnaamras_site" data-ev="mid">
       <svg viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M4 2.8v18.4c0 .3.3.5.6.3l15.9-9.2c.3-.2.3-.6 0-.8L4.6 2.5c-.3-.2-.6 0-.6.3z"/></svg>
       <span class="lbl"><span class="en">Install Now – Free</span><span class="hi">अभी मुफ़्त Install करें</span></span>
     </a>
@@ -204,11 +208,24 @@
 
 <div class="sticky">
   <div class="in">
-    <img src="naamras-logo.png" alt="" width="46" height="46">
+    <picture><source srcset="img/logo-264.webp" type="image/webp"><img src="img/logo-264.jpg" alt="" width="46" height="46" decoding="async"></picture>
     <div class="t"><b>नामरस</b><small>Naam Jap Counter • मुफ़्त</small></div>
-    <a href="https://play.google.com/store/apps/details?id=com.asish.naamras" data-ev="sticky">Install करें</a>
+    <a href="https://play.google.com/store/apps/details?id=com.asish.naamras&amp;referrer=utm_source%3Dwebsite%26utm_medium%3Dlanding_page%26utm_campaign%3Dnaamras_site" data-ev="sticky">Install करें</a>
   </div>
 </div>
 
+<script>
+(function(){try{
+  var q=location.search, r=document.referrer||"";
+  var fb=/[?&]fbclid=/.test(q)||/utm_source=(facebook|fb|instagram|ig)/i.test(q)||/(facebook|instagram|fb)\.com/i.test(r);
+  if(!fb)return;
+  var ref="utm_source%3Dfacebook%26utm_medium%3Dpaid_ad%26utm_campaign%3Dnaamras_fb_ad";
+  var links=document.querySelectorAll('a[href*="play.google.com/store/apps/details"]');
+  for(var i=0;i<links.length;i++){
+    var a=links[i], pos=links[i].getAttribute("data-ev")||"btn";
+    a.href="https://play.google.com/store/apps/details?id=com.asish.naamras&referrer="+ref+"%26utm_content%3D"+pos;
+  }
+}catch(e){}})();
+</script>
 </body>
 </html>
